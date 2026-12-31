@@ -21,3 +21,7 @@ I’m based in Karachi, Pakistan. I work with React, Next.js, TypeScript, Python
 - **AI-assisted workflows:** Draft replies for staff to review before anything goes out.
 
 I’m open to full-stack roles and small, well-defined projects. [Tell me what you’d like to improve](mailto:usmanubaidurrehman@gmail.com).
+
+## My GitHub Wrapped 2026
+
+[![@Ub207's GitHub Wrapped 2026](https://git-wrapped.com/api/github/wrapped-card?username=Ub207&theme=0)](https://git-wrapped.com/2026/Ub207)
